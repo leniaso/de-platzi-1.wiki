@@ -8,4 +8,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Documentación](./Documentación)
 
-[datos-curiosos](./datos-curiosos)
+[datos_curiosos](./datos_curiosos)
